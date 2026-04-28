@@ -1,0 +1,16 @@
+{
+    "name": "Smart Rescue AI",
+    "short_name": "Rescue AI",
+    "description": "Unified Smart Emergency Response App",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#dc2626",
+    "theme_color": "#dc2626",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/3233/3233483.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
